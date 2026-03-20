@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carlock Family Restaurant | Warm & Authentic Local Dining</title>
+    <meta name="description" content="Welcome to Carlock Family Restaurant. Where great food meets family tradition. Join us in Carlock, IL for a premium yet cozy dining experience.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="brand">Carlock.</a>
+            
+            <div class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+            
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#about">Our Story</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#location">Visit Us</a></li>
+                <li><a href="#location" class="nav-cta">Get Directions</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="fade-in-up">Welcome to Carlock Family Restaurant</h1>
+            <p class="fade-in-up delay-1">Where great food meets family tradition.</p>
+            <div class="hero-buttons fade-in-up delay-2">
+                <a href="#menu" class="btn btn-primary">View Menu</a>
+                <a href="#location" class="btn btn-outline">Get Directions</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+        <div class="container about-grid">
+            <div class="about-text slide-in-left">
+                <h2 class="section-title">Our Story</h2>
+                <div class="title-underline"></div>
+                <p>For generations, the Carlock Family Restaurant has been the heart of our community. We believe that a meal is more than just food—it's an experience shared with loved ones. We source local ingredients to bring you the comforting flavors of home, all served in an environment where you are treated exactly like family.</p>
+                <p>From early morning breakfasts to hearty family dinners, our doors are always open to welcome you with a warm smile and a hot plate.</p>
+                <a href="#menu" class="btn btn-primary mt-4">Discover Our Food</a>
+            </div>
+            <div class="about-image slide-in-right">
+                <div class="image-frame">
+                    <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Restaurant interior with warm lighting" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu section bg-light" id="menu">
+        <div class="container text-center">
+            <h2 class="section-title">Our Menu</h2>
+            <div class="title-underline center-underline"></div>
+            <p class="section-subtitle">Crafted with care, served with love.</p>
+            
+            <div class="menu-categories">
+                <button class="category-btn active" data-filter="all">All</button>
+                <button class="category-btn" data-filter="breakfast">Breakfast</button>
+                <button class="category-btn" data-filter="lunch">Lunch</button>
+                <button class="category-btn" data-filter="dinner">Dinner</button>
+            </div>
+
+            <div class="menu-grid">
+                <!-- Breakfast Item 1 -->
+                <div class="menu-card" data-category="breakfast">
+                    <div class="menu-img-wrapper">
+                        <img id="img-breakfast" src="assets/pancakes.png" alt="Classic Pancakes" loading="lazy">
+                    </div>
+                    <div class="menu-info">
+                        <div class="menu-header">
+                            <h3>Homestyle Pancakes</h3>
+                            <span class="price">$12.00</span>
+                        </div>
+                        <p>Fluffy stacks with warm maple syrup and house-churned butter.</p>
+                    </div>
+                </div>
+
+                <!-- Lunch Item 1 -->
+                <div class="menu-card" data-category="lunch">
+                    <div class="menu-img-wrapper">
+                        <img id="img-burger" src="assets/burger.png" alt="Gourmet Burger" loading="lazy">
+                    </div>
+                    <div class="menu-info">
+                        <div class="menu-header">
+                            <h3>Carlock Signature Burger</h3>
+                            <span class="price">$16.50</span>
+                        </div>
+                        <p>1/2 lb beef patty, melted cheddar, house sauce, on a brioche bun. Served with fries.</p>
+                    </div>
+                </div>
+
+                <!-- Dinner Item 1 -->
+                <div class="menu-card" data-category="dinner">
+                    <div class="menu-img-wrapper">
+                        <img src="assets/chicken.png" alt="Roasted Chicken" loading="lazy">
+                    </div>
+                    <div class="menu-info">
+                        <div class="menu-header">
+                            <h3>Herb-Roasted Chicken</h3>
+                            <span class="price">$19.00</span>
+                        </div>
+                        <p>Half chicken roasted with garlic and herbs, served with seasonal vegetables.</p>
+                    </div>
+                </div>
+
+                <!-- Dinner Item 2 -->
+                <div class="menu-card" data-category="dinner">
+                    <div class="menu-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?auto=format&fit=crop&w=600&q=80" alt="Grilled Steak" loading="lazy">
+                    </div>
+                    <div class="menu-info">
+                        <div class="menu-header">
+                            <h3>Ribeye Steak</h3>
+                            <span class="price">$28.00</span>
+                        </div>
+                        <p>12oz hand-cut ribeye grilled to perfection, with mashed potatoes.</p>
+                    </div>
+                </div>
+                 <!-- Breakfast Item 2 -->
+                 <div class="menu-card" data-category="breakfast">
+                    <div class="menu-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?auto=format&fit=crop&w=600&q=80" alt="Avocado Toast" loading="lazy">
+                    </div>
+                    <div class="menu-info">
+                        <div class="menu-header">
+                            <h3>Avocado Smash Toast</h3>
+                            <span class="price">$14.00</span>
+                        </div>
+                        <p>Smashed avocado on sourdough with cherry tomatoes and a poached egg.</p>
+                    </div>
+                </div>
+                 <!-- Drinks -->
+                 <div class="menu-card" data-category="drinks">
+                    <div class="menu-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?auto=format&fit=crop&w=600&q=80" alt="Craft Coffee" loading="lazy">
+                    </div>
+                    <div class="menu-info">
+                        <div class="menu-header">
+                            <h3>Artisan Coffee</h3>
+                            <span class="price">$4.50</span>
+                        </div>
+                        <p>Locally roasted beans, brewed fresh. Available hot or iced.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="menu-cta mt-5">
+                <a href="#location" class="btn btn-outline">Call to Order</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews section" id="reviews">
+        <div class="container text-center">
+            <h2 class="section-title">What Our Guests Say</h2>
+            <div class="title-underline center-underline"></div>
+            
+            <div class="rating-display">
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                </div>
+                <h3 class="rating-score">4.6 / 5.0</h3>
+                <p class="rating-count">Based on 400+ community reviews</p>
+            </div>
+
+            <div class="testimonial-grid mt-5">
+                <div class="testimonial-card">
+                    <i class="fas fa-quote-left quote-icon"></i>
+                    <p class="review-text">"Absolutely the best breakfast in town. The atmosphere is so warm, and you really do feel like part of the family as soon as you walk in."</p>
+                    <h4 class="reviewer-name">- Sarah M.</h4>
+                </div>
+                <div class="testimonial-card">
+                    <i class="fas fa-quote-left quote-icon"></i>
+                    <p class="review-text">"We brought our whole family for dinner. The food was spectacular—especially the signature burger. Fast, friendly service!"</p>
+                    <h4 class="reviewer-name">- James T.</h4>
+                </div>
+                <div class="testimonial-card">
+                    <i class="fas fa-quote-left quote-icon"></i>
+                    <p class="review-text">"A hidden gem in Carlock. The perfect pit stop if you want actual, delicious, home-cooked food. 10/10 recommend."</p>
+                    <h4 class="reviewer-name">- Emily & David</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services section bg-light" id="services">
+        <div class="container text-center">
+            <div class="services-wrapper">
+                <div class="service-item available">
+                    <div class="service-icon"><i class="fas fa-utensils"></i></div>
+                    <h3>Dine-in</h3>
+                    <span class="badge badge-success">Available</span>
+                </div>
+                <div class="service-item available">
+                    <div class="service-icon"><i class="fas fa-shopping-bag"></i></div>
+                    <h3>Takeaway</h3>
+                    <span class="badge badge-success">Available</span>
+                </div>
+                <div class="service-item unavailable">
+                    <div class="service-icon"><i class="fas fa-motorcycle"></i></div>
+                    <h3>Delivery</h3>
+                    <span class="badge badge-danger">Not Available</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location & Contact Section -->
+    <section class="location section" id="location">
+        <div class="container container-split">
+            <div class="contact-info">
+                <h2 class="section-title">Visit Us</h2>
+                <div class="title-underline"></div>
+                
+                <div class="info-block mt-4">
+                    <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+                    <div class="info-content">
+                        <h4>Address</h4>
+                        <p>304 E Washington Rd<br>Carlock, IL 61725<br>United States</p>
+                    </div>
+                </div>
+                
+                <div class="info-block">
+                    <div class="info-icon"><i class="fas fa-phone-alt"></i></div>
+                    <div class="info-content">
+                        <h4>Call Us</h4>
+                        <p>+1 309-376-4018</p>
+                    </div>
+                </div>
+
+                <div class="info-block">
+                    <div class="info-icon"><i class="fas fa-clock"></i></div>
+                    <div class="info-content">
+                        <h4>Hours of Operation</h4>
+                        <p>Opens daily at 7:00 AM</p>
+                        <div id="status-indicator" class="status-indicator mt-2">
+                            <span class="status-dot"></span>
+                            <span class="status-text">Checking status...</span>
+                        </div>
+                    </div>
+                </div>
+
+                <a href="https://maps.google.com/?q=304+E+Washington+Rd,+Carlock,+IL+61725" target="_blank" class="btn btn-primary mt-4">
+                    <i class="fas fa-directions mr-2"></i> Get Directions
+                </a>
+            </div>
+            
+            <div class="map-container">
+                <!-- Google Maps Embed -->
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3032.5516082980303!2d-89.1361710846006!3d40.5845899793448!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x880b0f0a40f2f0a1%3A0xc31e4001b92c4cd8!2s304%20E%20Washington%20Rd%2C%20Carlock%2C%20IL%2061725!5e0!3m2!1sen!2sus!4v1680000000000!5m2!1sen!2sus" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <h2>Carlock.</h2>
+                <p>Bringing families together over great food since day one.</p>
+                <div class="social-links mt-3">
+                    <a href="https://web.facebook.com/Carlockfamily?_rdc=1&_rdr#" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">Our Story</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#reviews">Reviews</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-contact">
+                <h3>Contact</h3>
+                <p>304 E Washington Rd, Carlock, IL</p>
+                <p>(309) 376-4018</p>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p>&copy; <span id="year"></span> Carlock Family Restaurant. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
